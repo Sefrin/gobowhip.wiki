@@ -1,10 +1,8 @@
-# Prozedurale Generierung
-
 brainstorming zu dynamischen inhalten
 
-## Terrain
+# Terrain
 
-### Idee: Rasterung
+## Idee: Rasterung
 
 aufteilung von welt in kacheln (quadrate). eine kachel hat einen kacheltyp. kacheltyp definiert, in welchen richtungen (nord, süd, west, ost) die kachel verbunden mit einer anderen bzw. nicht passierbar ist. damit lässt sich eine karte als eine 2d-matrix von integern darstellen. an dem punkt verlagert sich das problem:
 

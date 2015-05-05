@@ -1,5 +1,3 @@
-# Gobowhip Wiki
-
 Introtext hier.
 
 ## Namensherkunft

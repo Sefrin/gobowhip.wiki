@@ -1,6 +1,6 @@
 Introtext hier.
 
-## Namensherkunft
+# Namensherkunft
 
 Aus Monkey Island II: "big whoop" -> "gobo whip"
 
